@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.pnpm-debug.log*
+
+# Build artifacts
+dist/
+build/
+*.tsbuildinfo
+
+# Environment variables (CRITICAL: Do not commit!)
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Testing
+coverage/
+.vitest-result/
+
+# Sentinel Security
+.jules/sentinel-backups/
